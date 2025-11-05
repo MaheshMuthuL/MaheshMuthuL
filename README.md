@@ -1,6 +1,6 @@
 # 👋 Hi, I'm Mahesh Muthu!
 
-🎓 I'm a Computer Science student passionate about **AI, Machine Learning, and Blockchain**.  
+🎓 I'm a Computer Science student passionate about **AI, Machine Learning, ChatBots, and Blockchain**.  
 💡 I love building intelligent systems and working on real-world projects.
 
 ---
